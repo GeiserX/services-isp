@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/GeiserX/services-isp/releases"><img src="https://img.shields.io/github/v/release/GeiserX/services-isp" alt="Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/services-isp" alt="License" /></a>
+  <a href="https://owndata.club/projects/isp-software/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub" /></a>
 </p>
 
 <p align="center">Task automation webapp for ISP operations</p>
