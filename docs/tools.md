@@ -6,8 +6,8 @@ Tools and discounts that pair well with services-isp, from a server to run the S
 
 | Tool | How it helps | Discount / code |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS to run the Shiny app next to its MySQL databases | **Up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`) |
-| [Railway](https://railway.com?referralCode=QfZlHJ) | Runs the app from Git or a Docker image, with no server to look after | **$20 credit** when you upgrade to a paid plan |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS to run the Shiny app next to its MySQL databases | **Up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`) |
+| [Railway](https://railway.com?referralCode=QfZlHJ) | Runs the Shiny app from a Docker image you build for it (Railway has no R builder), with no server to look after | **$20 credit** when you upgrade to a paid plan |
 | [Better Stack](https://betterstack.com/?ref=b-kcns) | Uptime monitoring and alerts for the back office, so you know when it goes down before your staff do | — |
 
 The app sends SQL and shell commands without escaping, so keep it on a trusted internal network behind authentication wherever you host it. See [How it works](how-it-works.md#security-model).

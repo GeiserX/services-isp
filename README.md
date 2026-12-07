@@ -59,8 +59,8 @@ Bugs go to the [issues](https://github.com/GeiserX/services-isp/issues); securit
 
 If you are deploying services-isp for your ISP and want somewhere to run it and a watch on its uptime, these tools pair well with it:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run the Shiny app next to its MySQL databases; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
-- **[Railway](https://railway.com?referralCode=QfZlHJ)** — runs the app from Git or a Docker image with no server to look after; **$20 credit** when you upgrade to a paid plan.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS to run the Shiny app next to its MySQL databases; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
+- **[Railway](https://railway.com?referralCode=QfZlHJ)** — runs the Shiny app from a Docker image you build for it (Railway has no R builder), with no server to look after; **$20 credit** when you upgrade to a paid plan.
 - **[Better Stack](https://betterstack.com/?ref=b-kcns)** — uptime monitoring and alerts for the back office.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**, and on this project's **[Tools & Discounts](https://geiserx.github.io/services-isp/tools/)** page.
