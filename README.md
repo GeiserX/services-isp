@@ -57,16 +57,16 @@ Bugs go to the [issues](https://github.com/GeiserX/services-isp/issues); securit
 
 ## Support this project
 
-**Disclosure.** The hosting and hardware links below are affiliate or referral links: if you sign up or buy through them, the maintainer earns a commission at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-- 20% off your first plan at [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) (code `ZETQINFOOMAB`): a Linux VPS to run the Shiny app next to its MySQL databases.
-- Seeed's current referral promotions at [Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn) (code `z9chjIn`; they vary and are not always on): mini PCs to run it on the ISP's own network.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run the Shiny app next to its MySQL databases.
+- [Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn): mini PCs to run it on the ISP's own network. Seeed's referral promotions vary and are not always on.
 
-Every GeiserX discount and way to help is on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/), and the [support page](https://geiserx.github.io/services-isp/support/) has the full list.
+More offers are on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/) and on the [support page](https://geiserx.github.io/services-isp/support/).
 
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that also support these projects.
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
 
-A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 

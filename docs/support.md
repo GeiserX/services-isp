@@ -4,22 +4,19 @@ services-isp is free and open source, built and maintained by one developer. The
 
 ## Hosting and hardware
 
-**Disclosure.** The links in this table are affiliate or referral links: if you sign up or buy through them, the maintainer earns a commission at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-| What you get | Provider | Good for |
-|---|---|---|
-| 20% off your first plan (code `ZETQINFOOMAB`) | [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Linux VPS to run the Shiny app next to its MySQL databases |
-| Seeed's current referral promotions (code `z9chjIn`), which vary and are not always on | [Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn) | mini PCs to run it on the ISP's own network |
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Linux VPS to run the Shiny app next to its MySQL databases.
+- [Seeed Studio](https://www.seeedstudio.com/?ref=z9chjIn): mini PCs to run it on the ISP's own network. Seeed's referral promotions vary and are not always on.
 
-See every affiliate offer and way to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+You do not need any of them to use services-isp. More offers are on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
 ## CashPilot
 
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have and shows what each one earns. Earnings depend on your country, your ISP and your hardware, and for many setups they are small. Its sign-up links are referral links, so using CashPilot also supports these projects.
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
 
 ## Direct support
 
 - A star on [GitHub](https://github.com/GeiserX/services-isp) helps other people find the project.
 - [GitHub Sponsors](https://github.com/sponsors/geiserx)
-- [Patreon](https://www.patreon.com/geiser)
 - [Buy Me a Coffee](https://www.buymeacoffee.com/geiser)
