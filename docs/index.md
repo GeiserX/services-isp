@@ -90,9 +90,9 @@ The interface is in Spanish. [Usage](usage.md) walks through each tab with the l
 - A security problem: follow the [security policy](https://github.com/GeiserX/services-isp/blob/main/SECURITY.md), never a public issue.
 - The other ISP tools (GenieACS, router provisioning, network statistics): [Related projects](related.md).
 
-## Support this project
+## Useful tools & discounts
 
-services-isp is free. Hosting and hardware discounts, CashPilot and the direct ways to back the work are on [Support this project](support.md).
+Looking for a VPS to run the app (up to 20% off), a managed host with $20 credit, or uptime monitoring for it? See [Tools & Discounts](tools.md).
 
 ## License
 
