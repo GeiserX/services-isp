@@ -1,6 +1,6 @@
 ---
 title: "VPS hosting, monitoring, and discounts for ISP apps"
-description: "VPS hosting and uptime monitoring options for services-isp—Hostinger VPS, Railway, and Better Stack—with referral discounts, companion links, and support."
+description: "VPS hosting and uptime monitoring for services-isp: Hostinger VPS, Railway and Better Stack, with referral discounts and links to companion projects."
 ---
 
 # Useful tools & discounts
