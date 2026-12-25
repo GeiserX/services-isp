@@ -1,3 +1,8 @@
+---
+title: "Use client lookup, billing alarms, signatures, and VDSL"
+description: "Walk through every Spanish tab: Datos CPE lookups, mobile and fixed GeCo billing alarms, HTML and JPG signatures, PDF line diagnosis, and VDSL port labeling."
+---
+
 # Usage
 
 The app has five tabs, in this order in the navigation bar. Labels are quoted as the app shows them, in Spanish, with the meaning next to them. In the two lookup boxes, pressing Enter runs the search.

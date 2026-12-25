@@ -1,3 +1,8 @@
+---
+title: "Configure RADIUS, MikroTik, antenna, DSLAM, and mail logins"
+description: "Locate every hardcoded host, credential, port, threshold, and file path across server.R, GetAntena.py, data/infoDSLAMs.csv, the GeCo scrapers, and mailR.R."
+---
+
 # Configuration
 
 There is no configuration file and there are no environment variables. Every host, password and path is a constant in the code, and the repository ships placeholders. Edit your own copy, and never push it anywhere public once it holds real credentials.

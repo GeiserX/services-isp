@@ -1,3 +1,8 @@
+---
+title: "VPS hosting, monitoring, and discounts for ISP apps"
+description: "VPS hosting and uptime monitoring options for services-isp—Hostinger VPS, Railway, and Better Stack—with referral discounts, companion links, and support."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with services-isp, from a server to run the Shiny app to a watch on whether it stays up.

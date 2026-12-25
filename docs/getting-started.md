@@ -1,3 +1,8 @@
+---
+title: "Install requirements and run the Shiny app and scrapers"
+description: "Install R, Python, MySQL, pandoc, and Selenium dependencies, clone into /home/tecnico/WebServicios, start the Shiny app, and run the billing alarm scrapers."
+---
+
 # Getting started
 
 services-isp is the web app one ISP ran on an internal server, published the way it ran. It is not a package. To run it you connect it to the same kind of systems it was written for, and you edit the code to point at yours.
