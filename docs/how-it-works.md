@@ -1,3 +1,8 @@
+---
+title: "Architecture, client lookup flow, scrapers, and security"
+description: "See how ui.R and server.R connect to MySQL, RouterOS API, SSH via rPython, pandoc, and PhantomJS scrapers, plus the internal-only security model."
+---
+
 # How it works
 
 ## The parts

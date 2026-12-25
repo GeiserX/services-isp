@@ -1,3 +1,8 @@
+---
+title: "Fix blank tabs, rPython, pandoc PDF, and VDSL errors"
+description: "Resolve hidden Shiny errors, archived rPython installs, pandoc --pdf-engine changes, Python 2 VDSL failures, missing antenna leases, and broken GeCo scrapers."
+---
+
 # Troubleshooting
 
 ## A tab stays blank

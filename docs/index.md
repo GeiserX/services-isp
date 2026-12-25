@@ -1,4 +1,6 @@
 ---
+title: "ISP back-office Shiny app for RADIUS, MikroTik, and VDSL"
+description: "R/Shiny app for ISP technicians: look up RADIUS clients, inspect MikroTik leases and airOS antennas, export PDF reports, track billing alarms, and view VDSL."
 hide:
   - navigation
 ---
